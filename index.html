@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>西游：齐天大圣 - 81难征途</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #0c0a09;
+            font-family: 'Noto Serif SC', serif;
+        }
+        canvas {
+            image-rendering: pixelated;
+        }
+        /* 酷炫动画定义 */
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(2deg); }
+        }
+        .animate-float { animation: float 6s ease-in-out infinite; }
+
+        @keyframes ink-spread {
+            0% { filter: blur(20px); opacity: 0; transform: scale(0.8); }
+            100% { filter: blur(0); opacity: 1; transform: scale(1); }
+        }
+        .animate-ink { animation: ink-spread 2s cubic-bezier(0.19, 1, 0.22, 1) forwards; }
+
+        @keyframes gold-glimmer {
+            0%, 100% { opacity: 0.3; filter: brightness(1); }
+            50% { opacity: 1; filter: brightness(2) drop-shadow(0 0 15px gold); }
+        }
+        .animate-glimmer { animation: gold-glimmer 3s infinite; }
+
+        @keyframes scroll-open {
+            0% { height: 0; opacity: 0; }
+            100% { height: 100%; opacity: 1; }
+        }
+        .animate-scroll { animation: scroll-open 1.5s ease-out forwards; }
+
+        @keyframes bagua-rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .animate-bagua { animation: bagua-rotate 20s linear infinite; }
+
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+</body>
+</html>

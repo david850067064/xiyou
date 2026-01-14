@@ -1,0 +1,9 @@
+{
+  "name": "西游：齐天大圣 - 81难征途",
+  "description": "一款以《西游记》为背景的2D东方奇幻平台动作游戏。扮演孙悟空，重走九九八十一难，利用如意金箍棒与神力降妖伏魔。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
